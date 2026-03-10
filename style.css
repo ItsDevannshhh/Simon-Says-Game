@@ -1,38 +1,111 @@
-h1,h3,h4{
-    text-align: center;
-}
-.btn-container{
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    margin: 0;
+    padding: 0;
     display: flex;
-    height: 350px;
-    width: 350px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+    transition: background 0.3s ease;
+}
+
+body.game-over {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    opacity: 0.9;
+}
+
+h4 {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    font-weight: bold;
+}
+
+.btn-container {
+    display: flex;
+    height: 400px;
+    width: 400px;
     margin: 1.5rem auto;
     justify-content: space-around;
     align-items: center;
     flex-wrap: wrap;
-    /* margin: 10px; */
-}
-.btn{
-    height: 130px;
-    width: 130px;
-    border: 7px solid black;
-    border-radius: 15px;
-}
-.red{
-    background-color: red;
-}
-.green{
-    background-color: green;
-}
-.yellow{
-    background-color: yellow;
-}
-.purple{
-    background-color: purple;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
 }
 
-.flash{
-    background-color: white;
+.btn {
+    height: 150px;
+    width: 150px;
+    border: 5px solid #333;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
 }
-.userflash{
-    background-color: black;
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.red {
+    background: linear-gradient(45deg, #ff6b6b, #ee5a52);
+}
+
+.green {
+    background: linear-gradient(45deg, #51cf66, #40c057);
+}
+
+.yellow {
+    background: linear-gradient(45deg, #ffd43b, #fab005);
+}
+
+.purple {
+    background: linear-gradient(45deg, #9775fa, #845ef7);
+}
+
+.flash {
+    background-color: white !important;
+    box-shadow: 0 0 50px rgba(255, 255, 255, 1), 0 0 100px rgba(255, 255, 255, 0.8), 0 0 150px rgba(255, 255, 255, 0.6) !important;
+    transform: scale(1.1);
+}
+
+.userflash {
+    background-color: black !important;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 1), 0 0 100px rgba(0, 0, 0, 0.8), 0 0 150px rgba(0, 0, 0, 0.6) !important;
+    transform: scale(1.1);
+}
+
+@media (max-width: 600px) {
+    .btn-container {
+        height: 300px;
+        width: 300px;
+    }
+    .btn {
+        height: 120px;
+        width: 120px;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+    h3 {
+        font-size: 1.2rem;
+    }
 }

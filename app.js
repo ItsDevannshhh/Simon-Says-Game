@@ -62,9 +62,9 @@ function checkAns(){
         //not matched
         h3.innerHTML = `Game Over! . Your score is <b>${score}</b> <br> Press any key to start the game`;
         let body = document.querySelector("body");
-        body.style.backgroundColor = "rgb(195, 11, 11)";
+        body.classList.add("game-over");
         setTimeout(() => {
-            body.style.backgroundColor= "white";
+            body.classList.remove("game-over");
         }, 150);
         reset();
     }
